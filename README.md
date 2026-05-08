@@ -590,6 +590,11 @@ With these functionalities, the AI assistant can summarize key points within an 
         <td>A Rust framework for AI agent development, designed to build a highly composable, autonomous, and perpetually memorizing network of AI agents.</td>
     </tr>
     <tr>
+        <td> <img src="https://avatars.githubusercontent.com/u/191489003?s=200&v=4" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/deepseek-ai/awesome-deepseek-integration/blob/main/docs/whale/README.md">Whale</a> </td>
+        <td>A DeepSeek-native coding agent for the terminal. 90% prefix-cache hit rate, ~30× cheaper per task vs Claude Code. Go CLI/TUI with built-in tool-use, MCP support, Skills system, session persistence, and DeepSeek-specific optimizations (tool-call repair, cache-first loop, reasoning_effort control).</td>
+    </tr>
+    <tr>
         <td> <img src="https://www.dreams.fun/favicon.ico" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/daydreamsai/daydreams">Daydreams</a> </td>
         <td>Daydreams is a generative crosschain agent framework for executing anything onchain. Autonomous and easy to build on enabling the next generation of agents.</td>

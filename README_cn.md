@@ -489,6 +489,11 @@
         <td> 一个专为 AI 智能体开发设计的 Rust 语言框架，致力于构建高度可组合、自主运行且具备永久记忆能力的 AI 智能体网络。 </td>
     </tr>
     <tr>
+        <td> <img src="https://avatars.githubusercontent.com/u/191489003?s=200&v=4" alt="Icon" width="64" height="auto" /> </td>
+        <td> <a href="https://github.com/deepseek-ai/awesome-deepseek-integration/blob/main/docs/whale/README_cn.md">Whale</a> </td>
+        <td> 面向 DeepSeek 深度优化的终端 AI 编程 Agent。90% prefix-cache 命中率，单任务成本仅为 Claude Code 的 1/30。Go CLI/TUI，集成文件读写、shell 执行、MCP 支持、Skills 工作流系统和会话持久化，以及 DeepSeek 专有优化（工具调用修复、cache-first 循环、reasoning_effort 控制）。</td>
+    </tr>
+    <tr>
         <td> <img src="https://yomo.run/yomo-logo.png" alt="Icon" width="64" height="auto" /> </td>
         <td> <a href="https://github.com/deepseek-ai/awesome-deepseek-integration/blob/main/docs/yomo/README.md">YoMo</a> </td>
         <td> Stateful Serverless LLM Function Calling Framework with Strongly-typed Language Support </td>
